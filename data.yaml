@@ -1,0 +1,9 @@
+path: D:\AI-EWaste-Metal-System\dataset
+train: images/train
+val: images/val
+names:
+  0: PCB
+  1: RAM
+  2: Cable
+  3: Charger
+  4: Smartphone
